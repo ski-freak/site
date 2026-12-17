@@ -83,7 +83,8 @@ As mentioned before, the amount of grip the car has affects whether or not you c
 - Aim for low air time
 - Try to land in sd if you can
 - Ride trick
-- Jumping at an angle to reduce airtime
+- Jumping at an angle to reduce airtime on straight jumps
+- Try not to lose grip before the edge of the takeoff block
 - Use the shape of the blocks to reduce airtime
 - Pay attention to the exact shapes of blocks instead of just assuming you're driving over some abstract blobs and not worrying about it. Camera 7/freecam can help (not on console?)
 
