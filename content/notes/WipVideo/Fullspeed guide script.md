@@ -115,7 +115,7 @@ As mentioned before, the amount of grip the car has affects whether or not you c
 - On easier maps features are less important relative to speeddrifts, on harder maps they are more important.
 - This is all non gd info rn
 
-Describe mount to steer on certain entries/exits, depending on angle and sd
+Describe amount to steer on certain entries/exits, depending on angle and sd
 
 - Wallride
 	- [ ] Hit the apexes, don't overslide, small downward steering throughout. Adjust entry accordingly.
