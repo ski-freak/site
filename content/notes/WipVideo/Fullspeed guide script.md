@@ -81,7 +81,7 @@ As mentioned before, the amount of grip the car has affects whether or not you c
 # Practice advice
 - Watch your replays in camera 2
 	- Unavailable on console // nag your pc friends to screenshare
-- Watch wr replay with inputs (ghosts++)
+- Watch wr replay with inputs (ghosts++) (can also use cam2)
 	- Unavailable on console // nag your pc friends to screenshare
 - Finish your runs!!!
 - Goes for any track style: You should ***always*** have a plan for what you are trying to do on each part of the map you are playing. You shouldn't ever be just driving and reacting to what is happening, you should have a particular line you are trying to go for (or predetermined backup strat if the main strat is sometimes unavailable on certain entry lines).
@@ -101,7 +101,9 @@ As mentioned before, the amount of grip the car has affects whether or not you c
 	- Entries
 	- Exit sds
 	- Minor variations depending on map
-
+- Break features down into component parts (walls, tubes, and loops)
+- Focus on pre aiming into the feature correctly & not sliding while in it, instead of steering in the middle of the feature to get where you are trying to go.
+- This is all non gd info rn
 
 Describe mount to steer on certain entries/exits, depending on angle and sd
 
