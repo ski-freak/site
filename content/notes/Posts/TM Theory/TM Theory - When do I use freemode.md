@@ -1,6 +1,6 @@
 ---
-title: TM Theory - When do I use freemode
-enableToc: 
+title: TM Theory - When do I use freemode?
+enableToc:
 date: 2024-09-24
 tags:
   - posts

@@ -5,6 +5,8 @@ date: 2024-02-05
 tags:
   - posts
 ---
+Update: This has since been fixed
+
 Im 99% sure that nadeo ruined a good portion of freemode mapping. Most blocks rotate from a corner, and this becomes an issue if you want to make for example a 45 degree wall, as the axis of rotation will be off and it won't line up. The top half quarterpipe however rotates from the center, so you can use it to rotate things in a perfect circle. Entry made a wacky wheel macroblock with some wallrides surrounding one so that you can make 45 degree walls for example.
 
 This is the Entrylag macroblock:
