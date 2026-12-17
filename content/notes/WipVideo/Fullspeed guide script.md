@@ -84,7 +84,8 @@ As mentioned before, the amount of grip the car has affects whether or not you c
 - Try to land in sd if you can
 - Ride trick
 - Jumping at an angle to reduce airtime
-- Pay attention to the exact shapes of blocks, camera 7/freecam can help (not on console?)
+- Use the shape of the blocks to reduce airtime
+- Pay attention to the exact shapes of blocks instead of just assuming you're driving over some abstract blobs and not worrying about it. Camera 7/freecam can help (not on console?)
 
 # Practice advice
 - Watch your replays in camera 2
