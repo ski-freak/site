@@ -103,6 +103,7 @@ As mentioned before, the amount of grip the car has affects whether or not you c
 	- Minor variations depending on map
 - Break features down into component parts (walls, tubes, and loops)
 - Focus on pre aiming into the feature correctly & not sliding while in it, instead of steering in the middle of the feature to get where you are trying to go.
+- On easier maps features are less important relative to speeddrifts, on harder maps they are more important.
 - This is all non gd info rn
 
 Describe mount to steer on certain entries/exits, depending on angle and sd
