@@ -17,7 +17,7 @@ These three components, speed drifts, features, and transitions, are the buildin
 
 (insert matt's ramblings clip)
 
-Step 1 of speed drifting is to get into a drift. You should see four tire skids. You then want to steer in a way which results them overlapping at a spesific angle (you can start with 50%) and keep the speed drift going as long as you can. You can start a speed drift by 
+Step 1 of speed drifting is to get into a drift. You should see four tire skids. You then want to steer in a way which results them overlapping at a spesific angle (you can aim for 50% overlap if you're a beginner) and keep the speed drift going as long as you can. You can start a speed drift by 
 - using a small patch of dirt, grass, or plastic
 - Fullsteering for a long moment while travelling at over 600kmh
 - landing a jump in the speed drift angle
