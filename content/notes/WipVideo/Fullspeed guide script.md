@@ -122,16 +122,22 @@ Where to look (apex)
 
 - Wallride
 	- [ ] Hit the apexes, don't overslide, small downward steering throughout. Adjust entry accordingly.
+	- [ ] Direction car should be facing when entering walls / steer while going up the quarterpipes to adjust your angle
+	- [ ] Entering earlier vs later
 	- Different entry blocks
 		- Regular Apex on entry and exit (???)
-		- Helper (Chroma's Hideout)
+		- Helper (that Rev map)
 		- Flat block (Ra)
 	- Climber wall (Free from the Shackles of Gravity)
-	- Jump Wall (Heart of Gold)
+	- Jump Wall (Heart of Gold, Alondite)
 		- [ ] Steering in opposite direction causing wobble
 	- [ ] Exit sds (away from wall, towards wall)
+		- Steering extra far down to make room for sd (laurids totd)
+		- 
 	- [ ] Entry sd (sd as much (wide) as you can into it without oversliding the wall, getting an sd off of the entry quarterpipe)
 	- Hunter wall (Early Bird, Atomize)
+		- Slippery vs not slippery
+	- Uncalc walls & clipping apex
 - Loop
 	- Platform (Early Bird)
 		- [ ] Enter straight & near the inside of the loop, don't steer in it
@@ -139,9 +145,7 @@ Where to look (apex)
 		- [ ] Enter on the very outside edge with car parallel to road loop or slightly inwards, end on the opposite outside edge. Mostly PF during road loop with steering adjustments to aim for entry/exit. Steer inwards on the exit for exit sd.
 - Tube
 	- [ ] Only steer into tube or pf once you are in it (unless doing gd)
-	- [ ] Drive longer distance in tube
-	- [ ] Mention GD, leave details for later/Laurids to deal with
-		- [ ] Can sd in anything flat or tube shaped, can't sd in walls & loops
+	- [ ] When to drive longer/shorter distance in tube (depends on speed)
 	- Normal example (Romance is Dead)
 	- Flicking away from the tube on entry (???)
 	- Hunter exit (Ra)
