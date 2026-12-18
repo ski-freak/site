@@ -146,6 +146,7 @@ Where to look (apex)
 - Tube
 	- [ ] Only steer into tube or pf once you are in it (unless doing gd)
 	- [ ] When to drive longer/shorter distance in tube (depends on speed)
+	- [ ] Tube pushes/rotates the car somewhat, more in smaller tubes. must steer to counteract this and remain in noslide
 	- Normal example (Romance is Dead)
 	- Flicking away from the tube on entry (???)
 	- Hunter exit (Ra)
